@@ -1,0 +1,4 @@
+BiletStandard B00123 08:00 09:30
+Abonament B00234 07:00 10:00
+BiletReducere B00345 09:00 11:00
+BiletTuristic B00456 06:00 18:00
